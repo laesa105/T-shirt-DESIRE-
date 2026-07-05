@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DESIRE — Koleksi T-shiirt Pilihan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar-desire">
+      <a href="#" class="brand">DESIR<span>E</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#koleksi">Produk</a></li>
+        <li><a href="#tentang">Tentang Kami</a></li>
+        <li><a href="#order">Cara Order</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="cart-btn" id="cartBtn" title="Keranjang Belanja">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav-toggle" id="navToggle">&#9776;</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-text">D</div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Koleksi Terbaik 2026</p>
+        <h1 class="hero-title">Temukan T-shirt<br>di <em>DESIRE</em></h1>
+        <p class="hero-sub">Tampil keren dengan T-shirt dari DESIRE — dengan design yang menarik dan beda dengan yang lain.</p>
+        <a href="#koleksi" class="btn-hero">Lihat Koleksi</a>
+      </div>
+    </section>
+
+    <!-- CATALOGUE -->
+    <section class="section-catalogue" id="koleksi">
+      <span class="section-eyebrow">Our Collection</span>
+      <h2 class="section-title">T-shirt Pilihan Kami</h2>
+      <p class="section-desc">Beberapa design dibuat dari gambar gambar saya pribadi</p>
+
+      <div class="row row-cols-lg-3 row-cols-sm-2 row-cols-1 g-4" id="bookGrid"></div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section class="section-tentang" id="tentang">
+      <div class="tentang-inner">
+        <img src="images/about-us.png" alt="Tentang Desire" class="tentang-img">
+        <div class="tentang-text">
+          <span class="section-eyebrow">About Us</span>
+          <h2 class="section-title">Tentang Kami</h2>
+          <p>DESIRE adalah toko T-shirt terbaik dengan design yang menarik dan beberapa design dibuat dari gambar gambar saya pribadi untuk menciptakan cirikhas tersendiri dan tentunya beda dengan brand yang lain.</p>
+          <p>Dengan koleksi yang terus diperbarui dan layanan yang bersahabat, kami berkomitmen untuk menjadi teman setia dalam pencarian T-shirt terbaik.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA ORDER -->
+    <section class="section-order" id="order">
+      <span class="section-eyebrow">How To Order</span>
+      <h2 class="section-title">Cara Order</h2>
+      <p class="section-desc">Mudah, cepat, dan terpercaya. Dapatkan T-shirt pilihan Anda hanya dalam beberapa langkah.</p>
+      <div class="order-steps">
+        <div class="step-card"><div class="step-num">01</div><p class="step-title">Pilih T-shirt</p><p class="step-desc">Telusuri koleksi kami dan klik tombol detail untuk informasi lengkap.</p></div>
+        <div class="step-card"><div class="step-num">02</div><p class="step-title">Tambah Keranjang</p><p class="step-desc">Klik "Tambah ke Keranjang" pada T-shirt pilihan Anda.</p></div>
+        <div class="step-card"><div class="step-num">03</div><p class="step-title">Isi Alamat &amp; Bayar</p><p class="step-desc">Isi data alamat pengiriman dan pilih metode pembayaran favoritmu.</p></div>
+        <div class="step-card"><div class="step-num">04</div><p class="step-title">Terima Paket</p><p class="step-desc">T-shirt dikirim ke alamat Anda dengan aman dan terpercaya.</p></div>
+      </div>
+    </section>
+
+    <!-- KONTAK / SOSIAL MEDIA -->
+    <section class="section-kontak" id="kontak">
+      <div class="kontak-inner">
+        <span class="section-eyebrow">Stay Connected</span>
+        <h2 class="section-title">Hubungi &amp; Ikuti Kami</h2>
+        <p class="section-desc">Ada pertanyaan seputar pesanan atau ingin lihat rekomendasi T-shirt terbaru? Sapa kami lewat kanal berikut.</p>
+        <div class="kontak-links">
+          <a href="https://wa.me/6281234567890" target="_blank" class="kontak-card">
+            <svg viewBox="0 0 24 24" fill="#25D366"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.74 13.4L3 21l3.72-1.29a8.9 8.9 0 0 0 5.33 1.7h.01a8.94 8.94 0 0 0 5.54-15.09Zm-5.55 13.7h-.01a7.42 7.42 0 0 1-3.77-1.03l-.27-.16-2.8.97.94-2.72-.18-.28a7.44 7.44 0 0 1 11.55-9.2 7.4 7.4 0 0 1 2.18 5.27 7.44 7.44 0 0 1-7.64 7.15Zm4.08-5.57c-.22-.11-1.31-.65-1.51-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.16-.48.05-.22-.11-1.31-.62-1.9-1.44-.7-.99-.86-1.06-.42-1.06.15 0 .43-.16.7-.42.27-.27.35-.44.19-.66-.16-.22-.65-1.55-.9-2.13-.19-.44-.4-.38-.55-.38-.14 0-.31 0-.48.02-.16.02-.42.09-.63.31-.22.24-.83.83-.83 2 0 1.18.86 2.32.98 2.48.12.16 1.63 2.5 3.98 3.4 2.35.9 2.35.6 2.77.56.42-.04 1.31-.53 1.5-1.05.19-.51.19-.94.13-1.05-.05-.1-.2-.16-.42-.27Z"/></svg>
+            <span>WhatsApp<span class="kontak-sub">088802338141</span></span>
+          </a>
+          <a href="https://instagram.com/desire.bookstore" target="_blank" class="kontak-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+            <span>Instagram<span class="kontak-sub">@DESIRE</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">&copy; 2026 <span>DESIRE</span> — Semua hak dilindungi</footer>
+
+    <!-- MODAL DETAIL PRODUK -->
+    <div class="modal fade modal-desire" id="detailModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Detail Produk</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row g-4">
+              <div class="col-md-5">
+                <img id="modalImg" src="" alt="" class="modal-img">
+              </div>
+              <div class="col-md-7">
+                <p class="modal-book-name" id="modalName"></p>
+                <p class="modal-genre" id="modalGenre"></p>
+                <p class="modal-price" id="modalPrice"></p>
+                <p class="modal-desc" id="modalDesc"></p>
+                <div class="qty-control">
+                  <button class="qty-btn" id="qtyMinus">−</button>
+                  <span class="qty-num" id="qtyNum">1</span>
+                  <button class="qty-btn" id="qtyPlus">+</button>
+                  <span style="font-size:0.82rem;color:var(--text-muted);margin-left:0.3rem">pcs</span>
+                </div>
+                <button class="btn-add-cart-modal" id="modalAddCart">+ Tambah ke Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CART PANEL -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+        <h2>🛒 Keranjang Belanja</h2>
+        <button class="cart-close" id="cartClose">&times;</button>
+      </div>
+      <div class="cart-body" id="cartBody">
+        <div class="cart-empty" id="cartEmpty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <p>Keranjang masih kosong.<br>Yuk pilih T-shirt favoritmu!</p>
+        </div>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="cart-total-row">
+          <span class="cart-total-label">Total</span>
+          <span class="cart-total-price" id="cartTotal">Rp 0</span>
+        </div>
+        <button class="btn-checkout" id="btnCheckout">Lanjut ke Pembayaran</button>
+      </div>
+    </div>
+
+    <!-- MODAL CHECKOUT: ALAMAT + METODE PEMBAYARAN -->
+    <div class="modal fade modal-desire" id="checkoutModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Checkout Pesanan</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+
+            <!-- STEP: FORM -->
+            <div id="checkoutFormStep">
+              <p class="checkout-section-title">📍 Alamat Pengiriman</p>
+              <label class="checkout-label">Nama Penerima</label>
+              <input type="text" class="checkout-input" id="inputNama" placeholder="Contoh: Laee Fadillah">
+
+              <label class="checkout-label">No. WhatsApp</label>
+              <input type="tel" class="checkout-input" id="inputTelepon" placeholder="Contoh: 0812xxxxxxx">
+
+              <label class="checkout-label">Alamat Lengkap</label>
+              <textarea class="checkout-textarea" id="inputAlamat" placeholder="Nama jalan, no. rumah, RT/RW, kelurahan, kecamatan, kota, kode pos"></textarea>
+
+              <p class="checkout-error" id="checkoutError">Mohon lengkapi semua data alamat sebelum melanjutkan.</p>
+
+              <hr class="checkout-divider">
+
+              <p class="checkout-section-title">💳 Metode Pembayaran</p>
+              <div class="payment-methods" id="paymentMethods">
+                <div class="payment-card" data-method="seabank">
+                  <span class="payment-icon">🏦</span>
+                  <span class="payment-name">SeaBank</span>
+                </div>
+                <div class="payment-card" data-method="dana">
+                  <span class="payment-icon">💠</span>
+                  <span class="payment-name">DANA</span>
+                </div>
+                <div class="payment-card" data-method="gopay">
+                  <span class="payment-icon">🟢</span>
+                  <span class="payment-name">GoPay</span>
+                </div>
+                <div class="payment-card" data-method="cod">
+                  <span class="payment-icon">📦</span>
+                  <span class="payment-name">COD</span>
+                </div>
+              </div>
+
+              <div class="payment-detail-box" id="paymentDetailBox"></div>
+
+              <div class="checkout-summary" id="checkoutSummary"></div>
+
+              <button class="btn-confirm-order" id="btnConfirmOrder">Konfirmasi &amp; Bayar Sekarang</button>
+            </div>
+
+            <!-- STEP: PROSES PEMBAYARAN -->
+            <div id="checkoutProcessStep" style="display:none">
+              <div class="payment-processing">
+                <div class="spinner-gold"></div>
+                <p>Memproses pembayaranmu, mohon tunggu sebentar...</p>
+              </div>
+            </div>
+
+            <!-- STEP: SUKSES -->
+            <div id="checkoutSuccessStep" style="display:none">
+              <div class="success-check">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <p class="success-title">Pembayaran Berhasil!</p>
+              <p class="success-sub">Terima kasih, pesananmu sedang kami siapkan.</p>
+              <p class="success-order-id" id="successOrderId"></p>
+              <div class="success-box" id="successBox"></div>
+              <button class="btn-success-wa" id="btnSuccessWA">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.74 13.4L3 21l3.72-1.29a8.9 8.9 0 0 0 5.33 1.7h.01a8.94 8.94 0 0 0 5.54-15.09Z"/></svg>
+                Konfirmasi via WhatsApp
+              </button>
+              <button class="btn-success-close" data-bs-dismiss="modal">Tutup</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast-cart" id="toastCart"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
